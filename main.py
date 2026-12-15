@@ -1,6 +1,6 @@
-"""Missed the 9 AM call: best one-line excuse."""
+"""One-line real pain: deploying on a Friday."""
 from pathlib import Path
-LINE = "Sorry I missed the 9 a.m. call — my neighbour knocked at 8:59 to ask if I could hear his smoke alarm, and by the time we found it was just his kettle, you'd all decided without me."
+LINE = "Deploying on Friday is just scheduling your weekend with the on-call phone as the third wheel."
 def main() -> None:
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
